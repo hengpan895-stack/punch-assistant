@@ -1,16 +1,15 @@
 {
-  "versionCode": 28,
-  "versionName": "3.15",
-  "apkUrl": "PunchAssistant-v3.15.apk",
+  "versionCode": 29,
+  "versionName": "3.16",
+  "apkUrl": "PunchAssistant-v3.16.apk",
   "pageUrl": "index.html",
   "size": 4527058,
-  "sha256": "5468897cff70922201893699f0e10202e8c8e43b0a43c1638871b84648b691eb",
+  "sha256": "7c4d748749796ab03fef0b50e622ed38d37d1c991374c120d0e2ce86c5ea4e17",
   "publishedAt": "2026-12-16",
   "notes": [
-    "下班定时打卡改用 separate FGS 类型（specialUse），不再占用定位前台服务",
-    "新增未捕获异常写入脱敏运行日志",
-    "更新弹窗支持“忽略此版本”，后续可在设置中手动检查更新",
-    "保留 targetSdk 36、edge-to-edge、预测性返回、日志脱敏与隐私说明"
+    "底部导航与主页面补充无障碍内容描述",
+    "合并重复的品牌指引数据，只保留 StepGuide 一套图文步骤",
+    "新增日志脱敏冒烟测试；保留 targetSdk 36、崩溃日志、忽略版本与隐私说明"
   ],
   "force": false
 }
