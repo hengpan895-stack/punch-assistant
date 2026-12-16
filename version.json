@@ -1,15 +1,16 @@
 {
-  "versionCode": 26,
-  "versionName": "3.13",
-  "apkUrl": "PunchAssistant-v3.13.apk",
+  "versionCode": 27,
+  "versionName": "3.14",
+  "apkUrl": "PunchAssistant-v3.14.apk",
   "pageUrl": "index.html",
-  "size": 4522962,
-  "sha256": "4199ac5b693f3b619d74019ef380ff421f7b5335215b700a459342f6fc49147b",
+  "size": 4527058,
+  "sha256": "db46388cc2e04ec006fce087335ffb981228ba031d7c4696ca37339928b4ceee",
   "publishedAt": "2026-12-16",
   "notes": [
-    "新增 App 内直接下载更新（DownloadManager，带 SHA-256 校验，完成后拉起系统安装）",
-    "设置页新增作者信息与 GitHub 仓库入口",
-    "更新通知/首页横幅点击后直接下载，不再经过浏览器"
+    "targetSdk 升级到 Android 16（API 36），适配 edge-to-edge 与预测性返回",
+    "设置 → 关于新增“检查更新”手动入口和“隐私说明”弹窗",
+    "运行日志自动脱敏坐标、手机号和邮箱",
+    "App 内直接下载更新（DownloadManager + SHA-256 校验 + 安装权限引导）"
   ],
   "force": false
 }
