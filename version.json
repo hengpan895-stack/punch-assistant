@@ -1,16 +1,16 @@
 {
-  "versionCode": 27,
-  "versionName": "3.14",
-  "apkUrl": "PunchAssistant-v3.14.apk",
+  "versionCode": 28,
+  "versionName": "3.15",
+  "apkUrl": "PunchAssistant-v3.15.apk",
   "pageUrl": "index.html",
   "size": 4527058,
-  "sha256": "db46388cc2e04ec006fce087335ffb981228ba031d7c4696ca37339928b4ceee",
+  "sha256": "5468897cff70922201893699f0e10202e8c8e43b0a43c1638871b84648b691eb",
   "publishedAt": "2026-12-16",
   "notes": [
-    "targetSdk 升级到 Android 16（API 36），适配 edge-to-edge 与预测性返回",
-    "设置 → 关于新增“检查更新”手动入口和“隐私说明”弹窗",
-    "运行日志自动脱敏坐标、手机号和邮箱",
-    "App 内直接下载更新（DownloadManager + SHA-256 校验 + 安装权限引导）"
+    "下班定时打卡改用 separate FGS 类型（specialUse），不再占用定位前台服务",
+    "新增未捕获异常写入脱敏运行日志",
+    "更新弹窗支持“忽略此版本”，后续可在设置中手动检查更新",
+    "保留 targetSdk 36、edge-to-edge、预测性返回、日志脱敏与隐私说明"
   ],
   "force": false
 }
