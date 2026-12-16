@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工位打卡助手 · 下载</title>
+<style>
+  :root {
+    --paper: #FBFAF6;
+    --ink: #171613;
+    --muted: #6B675E;
+    --line: #E5E1D8;
+    --card: #FFFFFF;
+    --lime: #C8F169;
+    --blue: #2C57F5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 28px 20px 48px; }
+  .hero { display: flex; align-items: center; gap: 18px; margin-top: 8px; }
+  .icon { width: 88px; height: 88px; border-radius: 22px; box-shadow: 0 8px 20px rgba(23,22,19,.18); }
+  .kicker { font-size: 12px; letter-spacing: 2px; color: var(--muted); font-weight: 800; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 6px 0 0; letter-spacing: .5px; }
+  .sub { color: var(--muted); font-size: 14px; line-height: 1.7; margin-top: 12px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 22px;
+    padding: 20px; margin-top: 18px;
+  }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px 10px; margin-bottom: 16px; }
+  .pill {
+    display: inline-flex; align-items: center; background: #EEF3FF; color: #25418F;
+    border-radius: 999px; padding: 7px 12px; font-size: 13px; font-weight: 800;
+  }
+  .pill.dark { background: var(--ink); color: var(--paper); }
+  .pill.lime { background: var(--lime); color: var(--ink); }
+  .btn {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    width: 100%; min-height: 56px; border-radius: 16px; text-decoration: none;
+    background: var(--ink); color: var(--paper); font-size: 17px; font-weight: 800;
+    margin-top: 10px; letter-spacing: .5px;
+  }
+  .btn.secondary { background: transparent; color: var(--ink); border: 1px solid #D8D4CA; margin-top: 10px; font-size: 15px; min-height: 50px; }
+  .btn small { font-weight: 600; opacity: .8; font-size: 13px; }
+  .hash {
+    margin-top: 14px; background: #F4F1EA; border-radius: 14px; padding: 12px 14px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px;
+    line-height: 1.6; color: #3A372F; word-break: break-all;
+  }
+  .hash button {
+    margin-top: 8px; border: 1px solid #D8D4CA; background: #FBFAF6; color: var(--ink);
+    border-radius: 999px; padding: 7px 12px; font-size: 12px; font-weight: 700;
+    min-height: 36px; cursor: pointer;
+  }
+  h2 { font-size: 18px; margin: 0 0 12px; }
+  ol, ul { margin: 0; padding-left: 22px; color: var(--muted); font-size: 14px; line-height: 1.85; }
+  ol b, ul b { color: var(--ink); }
+  .warn { color: #6B4706; background: #FFF7E6; border: 1px solid #F0DCB0; border-radius: 16px; padding: 14px 16px; font-size: 13.5px; line-height: 1.7; margin-top: 18px; }
+  .foot { color: #8A867B; font-size: 12px; line-height: 1.7; margin-top: 22px; text-align: center; }
+  a { color: var(--blue); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <img class="icon" src="icon.png" alt="工位打卡助手图标">
+    <div>
+      <div class="kicker">WELINK PUNCH ASSISTANT</div>
+      <h1>工位打卡助手</h1>
+      <div class="sub">到公司自动打卡，下班与加班分开记；节假日自动识别。</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="meta">
+      <span class="pill dark">Android 8.0+</span>
+      <span class="pill lime">最新版 v3.12</span>
+      <span class="pill">versionCode 25</span>
+      <span class="pill">约 4.5 MB</span>
+    </div>
+    <a class="btn" href="PunchAssistant-v3.12.apk" download>下载安装包 <small>PunchAssistant-v3.12.apk</small></a>
+    <a class="btn secondary" href="PunchAssistant-Deploy-Guide.pdf" target="_blank" rel="noopener">查看《安卓部署图文指引》PDF</a>
+    <div class="hash">
+      SHA-256：<br>631AE5B785505056EF35C1B16A07598285C0FD767A60AF1C1794CEDE3897FC5B
+      <br><button type="button" onclick="copyHash(this)">复制校验值</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>安装与部署（约 5 分钟）</h2>
+    <ol>
+      <li>用手机浏览器下载 APK，点开后按提示允许“安装未知应用 / 来自此来源的安装”。</li>
+      <li>已装旧版可直接<b>覆盖安装</b>（同签名，设置保留）；安装后打开 App。</li>
+      <li>按首页提示条进入「权限」页，完成定位、无障碍、通知、精确闹钟、后台保活、全屏通知/后台弹出共 6 项。</li>
+      <li>点权限页底部<b>「图文部署教程 · 本机 品牌 ›」</b>，按机型完成自启动/电池/多任务锁定等设置。</li>
+      <li>到公司点<b>「设为当前位置」</b>，确认时间后点「保存设置」；回首页点「立即测试运行」。</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>默认设置</h2>
+    <ul>
+      <li>上班侦测 <b>07:30–08:20</b>，下班 <b>18:00</b>（到点必打，不看定位），加班 <b>21:00</b>（仍在公司范围才打），周一至周日全部生效。</li>
+      <li>公司位置默认内置 <b>22.923979, 113.905380</b>、半径 200m；到公司后请重新点「设为当前位置」校准。</li>
+      <li>节假日识别默认开启，后台守护默认开启；最近任务中隐藏本应用默认开启，建议关闭它并在最近任务里锁定 App。</li>
+    </ul>
+  </div>
+
+  <div class="warn">
+    使用前请确认：手机已开启系统“智能解锁”（公司可信地点或可信蓝牙设备），WeLink 已登录并开启「快捷打卡」且桌面有快捷方式；否则自动点击可能失败。定位只在手机本地计算，不上传。
+  </div>
+
+  <div class="foot">
+    升级安装请确认新包 SHA-256 与上表一致 · 若浏览器提示“文件可能有害”，选择仍要下载并允许安装未知来源即可<br>
+    遇到问题请看 App 内「记录 → 查看运行日志」。
+  </div>
+</div>
+<script>
+function copyHash(btn) {
+  var text = '631AE5B785505056EF35C1B16A07598285C0FD767A60AF1C1794CEDE3897FC5B';
+  var done = function () { btn.textContent = '已复制 ✓'; setTimeout(function () { btn.textContent = '复制校验值'; }, 1800); };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done, function () { fallback(); });
+  } else { fallback(); }
+  function fallback() {
+    var ta = document.createElement('textarea');
+    ta.value = text; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); done(); } catch (e) { btn.textContent = '请长按上方文字复制'; }
+    document.body.removeChild(ta);
+  }
+}
+</script>
+</body>
+</html>

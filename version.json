@@ -1,0 +1,15 @@
+{
+  "versionCode": 25,
+  "versionName": "3.12",
+  "apkUrl": "PunchAssistant-v3.12.apk",
+  "pageUrl": "index.html",
+  "size": 4518866,
+  "sha256": "631ae5b785505056ef35c1b16a07598285c0fd767a60af1c1794cede3897fc5b",
+  "publishedAt": "2026-12-16",
+  "notes": [
+    "新增 App 内更新检查：发现新版本会在首页和系统通知提示",
+    "18:00 下班卡到点必打，不看定位；21:00 加班卡按公司范围定位判断",
+    "后台守护、窗口补启与 6 项权限检查"
+  ],
+  "force": false
+}
