@@ -1,15 +1,15 @@
 {
-  "versionCode": 30,
-  "versionName": "3.17",
-  "apkUrl": "PunchAssistant-v3.17.apk",
-  "pageUrl": "index.html",
-  "size": 4527058,
-  "sha256": "9631382eb8fe64640692ff713a0704167bcfc7d2b522dc245c1f0e64b7d4d792",
-  "publishedAt": "2026-12-16",
-  "notes": [
-    "修复应用内更新重复使用旧下载包：更新时校验下载缓存标签，旧版本包会自动删除并重新下载",
-    "下载完成后校验 APK 版本号，防止把旧版本当作新版本安装",
-    "保留 targetSdk 36、specialUse FGS、日志脱敏、隐私说明和忽略版本"
-  ],
-  "force": false
+    "versionCode":  31,
+    "versionName":  "3.18",
+    "apkUrl":  "PunchAssistant-v3.18.apk",
+    "pageUrl":  "index.html",
+    "size":  4527058,
+    "sha256":  "9e5d1e169a09e341a29350c1306818f0606bc7634ec563b72dc3d92cd23f001d",
+    "publishedAt":  "2026-12-17",
+    "notes":  [
+                  "修复手动测试结果不可见：测试完成后主动把首页带回前台并弹出结果 Toast，同时自动滚动到结果区域",
+                  "结果识别只读取 WeLink 当前窗口，排除本应用与其他应用文字，避免误识别",
+                  "手动测试记录改为“流程测试通过”，不再写成真实“打卡成功”记录"
+              ],
+    "force":  false
 }
