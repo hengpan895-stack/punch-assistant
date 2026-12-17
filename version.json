@@ -1,15 +1,15 @@
 {
-  "versionCode": 29,
-  "versionName": "3.16",
-  "apkUrl": "PunchAssistant-v3.16.apk",
+  "versionCode": 30,
+  "versionName": "3.17",
+  "apkUrl": "PunchAssistant-v3.17.apk",
   "pageUrl": "index.html",
   "size": 4527058,
-  "sha256": "7c4d748749796ab03fef0b50e622ed38d37d1c991374c120d0e2ce86c5ea4e17",
+  "sha256": "9631382eb8fe64640692ff713a0704167bcfc7d2b522dc245c1f0e64b7d4d792",
   "publishedAt": "2026-12-16",
   "notes": [
-    "底部导航与主页面补充无障碍内容描述",
-    "合并重复的品牌指引数据，只保留 StepGuide 一套图文步骤",
-    "新增日志脱敏冒烟测试；保留 targetSdk 36、崩溃日志、忽略版本与隐私说明"
+    "修复应用内更新重复使用旧下载包：更新时校验下载缓存标签，旧版本包会自动删除并重新下载",
+    "下载完成后校验 APK 版本号，防止把旧版本当作新版本安装",
+    "保留 targetSdk 36、specialUse FGS、日志脱敏、隐私说明和忽略版本"
   ],
   "force": false
 }
