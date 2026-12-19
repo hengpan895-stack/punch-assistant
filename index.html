@@ -84,14 +84,14 @@
   <div class="card">
     <div class="meta">
       <span class="pill dark">Android 8.0+</span>
-      <span class="pill lime">最新版 v3.18</span>
-      <span class="pill">versionCode 31</span>
+      <span class="pill lime">最新版 v3.19</span>
+      <span class="pill">versionCode 32</span>
       <span class="pill">约 4.5 MB</span>
     </div>
-    <a class="btn" href="PunchAssistant-v3.18.apk" download>下载安装包 <small>PunchAssistant-v3.18.apk</small></a>
+    <a class="btn" href="PunchAssistant-v3.19.apk" download>下载安装包 <small>PunchAssistant-v3.19.apk</small></a>
     <a class="btn secondary" href="PunchAssistant-Deploy-Guide.pdf" target="_blank" rel="noopener">查看《安卓部署图文指引》PDF</a>
     <div class="hash">
-      SHA-256：<br>9E5D1E169A09E341A29350C1306818F0606BC7634EC563B72DC3D92CD23F001D
+      SHA-256：<br>EF98F34D120BDA5B6778936DAE032594BF96DA62A921DC7CE72634A5ED0DF010
       <br><button type="button" onclick="copyHash(this)">复制校验值</button>
     </div>
   </div>
@@ -122,12 +122,13 @@
 
   <div class="foot">
     升级安装请确认新包 SHA-256 与上表一致 · 若浏览器提示“文件可能有害”，选择仍要下载并允许安装未知来源即可<br>
-    遇到问题请看 App 内「记录 → 查看运行日志」。
+    遇到问题请看 App 内「记录 → 查看运行日志」。<br>
+    <a href="PRIVACY.md">隐私说明</a>
   </div>
 </div>
 <script>
 function copyHash(btn) {
-  var text = '9E5D1E169A09E341A29350C1306818F0606BC7634EC563B72DC3D92CD23F001D';
+  var text = 'EF98F34D120BDA5B6778936DAE032594BF96DA62A921DC7CE72634A5ED0DF010';
   var done = function () { btn.textContent = '已复制 ✓'; setTimeout(function () { btn.textContent = '复制校验值'; }, 1800); };
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(text).then(done, function () { fallback(); });

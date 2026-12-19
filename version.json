@@ -1,15 +1,16 @@
 {
-    "versionCode":  31,
-    "versionName":  "3.18",
-    "apkUrl":  "PunchAssistant-v3.18.apk",
+    "versionCode":  32,
+    "versionName":  "3.19",
+    "apkUrl":  "PunchAssistant-v3.19.apk",
     "pageUrl":  "index.html",
     "size":  4527058,
-    "sha256":  "9e5d1e169a09e341a29350c1306818f0606bc7634ec563b72dc3d92cd23f001d",
-    "publishedAt":  "2026-12-17",
+    "sha256":  "ef98f34d120bda5b6778936dae032594bf96da62a921dc7ce72634a5ed0df010",
+    "publishedAt":  "2026-12-18",
     "notes":  [
-                  "修复手动测试结果不可见：测试完成后主动把首页带回前台并弹出结果 Toast，同时自动滚动到结果区域",
-                  "结果识别只读取 WeLink 当前窗口，排除本应用与其他应用文字，避免误识别",
-                  "手动测试记录改为“流程测试通过”，不再写成真实“打卡成功”记录"
+                  "修复桌面处于编辑状态时点击快捷方式不打开 WeLink：自动按返回退出编辑状态后重试",
+                  "点击快捷方式后校验是否真的进入 WeLink，未进入则快速失败，不再对着桌面等待 75 秒",
+                  "结果识别锁定到 WeLink 窗口，避免把桌面通知里的旧文字误判为本次结果",
+                  "限制结果等待上限，避免任务长时间占用导致反复提示“已有打卡任务在运行”"
               ],
     "force":  false
 }
