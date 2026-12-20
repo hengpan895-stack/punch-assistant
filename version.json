@@ -1,16 +1,15 @@
 {
-    "versionCode":  32,
-    "versionName":  "3.19",
-    "apkUrl":  "PunchAssistant-v3.19.apk",
+    "versionCode":  33,
+    "versionName":  "3.20",
+    "apkUrl":  "PunchAssistant-v3.20.apk",
     "pageUrl":  "index.html",
     "size":  4527058,
-    "sha256":  "ef98f34d120bda5b6778936dae032594bf96da62a921dc7ce72634a5ed0df010",
-    "publishedAt":  "2026-12-18",
+    "sha256":  "9776c0a4f2699133170b583027cf8a744c6fcd4f95bf9aa868cb68b2873c69be",
+    "publishedAt":  "2026-12-20",
     "notes":  [
-                  "修复桌面处于编辑状态时点击快捷方式不打开 WeLink：自动按返回退出编辑状态后重试",
-                  "点击快捷方式后校验是否真的进入 WeLink，未进入则快速失败，不再对着桌面等待 75 秒",
-                  "结果识别锁定到 WeLink 窗口，避免把桌面通知里的旧文字误判为本次结果",
-                  "限制结果等待上限，避免任务长时间占用导致反复提示“已有打卡任务在运行”"
+                  "新的快捷方式启动逻辑：优先用真实坐标手势短按，不再只依赖无障碍 ACTION_CLICK",
+                  "手势后校验是否进入 WeLink；不成功再节点点击/退出编辑状态重试",
+                  "保留结果只读 WeLink 窗口、快速失败和超时上限"
               ],
     "force":  false
 }
