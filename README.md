@@ -6,16 +6,16 @@
 
 ## 当前版本
 
-- 版本：v3.20
-- versionCode：33
-- 安装包：`PunchAssistant-v3.20.apk`
-- SHA-256：`9776C0A4F2699133170B583027CF8A744C6FCD4F95BF9AA868CB68B2873C69BE`
+- 版本：v3.21
+- versionCode：34
+- 安装包：`PunchAssistant-v3.21.apk`
+- SHA-256：`768598A22FC1B7E28FFE2E03DDB7CD5D500560F9B195B64C0A1FEA5B9008B208`
 
 ## 文件说明
 
 - `index.html`：下载页
 - `version.json`：App 更新检查用的版本清单（versionCode、APK、SHA-256、更新说明）
-- `PunchAssistant-v3.20.apk`：当前 Android 安装包
+- `PunchAssistant-v3.21.apk`：当前 Android 安装包
 - `_headers`：Cloudflare Pages 安全响应头
 - `404.html`：缺失文件 404 页面
 - `PRIVACY.md`：隐私说明

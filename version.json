@@ -1,15 +1,15 @@
 {
-    "versionCode":  33,
-    "versionName":  "3.20",
-    "apkUrl":  "PunchAssistant-v3.20.apk",
+    "versionCode":  34,
+    "versionName":  "3.21",
+    "apkUrl":  "PunchAssistant-v3.21.apk",
     "pageUrl":  "index.html",
     "size":  4527058,
-    "sha256":  "9776c0a4f2699133170b583027cf8a744c6fcd4f95bf9aa868cb68b2873c69be",
-    "publishedAt":  "2026-12-20",
+    "sha256":  "768598a22fc1b7e28ffe2e03ddb7cd5d500560f9b195b64c0a1fea5b9008b208",
+    "publishedAt":  "2026-12-22",
     "notes":  [
-                  "新的快捷方式启动逻辑：优先用真实坐标手势短按，不再只依赖无障碍 ACTION_CLICK",
-                  "手势后校验是否进入 WeLink；不成功再节点点击/退出编辑状态重试",
-                  "保留结果只读 WeLink 窗口、快速失败和超时上限"
+                  "方案A：解锁后立即补做打卡判断（监听 USER_PRESENT / SCREEN_ON），不再等待下一次 2 分钟巡检",
+                  "锁屏导致的失败不记失败记录、不消耗重试次数；解锁后立即重试",
+                  "仅监测窗口内监听解锁，退出窗口自动停止"
               ],
     "force":  false
 }
