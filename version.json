@@ -1,15 +1,15 @@
 {
-    "versionCode":  34,
-    "versionName":  "3.21",
-    "apkUrl":  "PunchAssistant-v3.21.apk",
+    "versionCode":  35,
+    "versionName":  "3.22",
+    "apkUrl":  "PunchAssistant-v3.22.apk",
     "pageUrl":  "index.html",
-    "size":  4527058,
-    "sha256":  "768598a22fc1b7e28ffe2e03ddb7cd5d500560f9b195b64c0a1fea5b9008b208",
-    "publishedAt":  "2026-12-22",
+    "size":  4531154,
+    "sha256":  "a6d2d93718eeb966ac18f61bcd261282c1e0ebabc810800bf2aff68f04be2143",
+    "publishedAt":  "2026-12-23",
     "notes":  [
-                  "方案A：解锁后立即补做打卡判断（监听 USER_PRESENT / SCREEN_ON），不再等待下一次 2 分钟巡检",
-                  "锁屏导致的失败不记失败记录、不消耗重试次数；解锁后立即重试",
-                  "仅监测窗口内监听解锁，退出窗口自动停止"
+                  "按推荐方案：其它App/锁屏只发通知，通知支持去打卡、稍后5分钟、本次跳过",
+                  "解锁后只有回到桌面/本App才自动执行；微信等其它App只通知",
+                  "优先通过 WeLink 导出的考勤快捷 Intent 直达，失败回退桌面快捷方式"
               ],
     "force":  false
 }
